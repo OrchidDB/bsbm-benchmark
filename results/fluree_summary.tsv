@@ -1,0 +1,118 @@
+tier	server	engine	release	clients	repeats	qmph_median	qmph_min	qmph_max	spread_pct	qps_median	min_repeat_seconds	mixes_per_repeat	accepted	check
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	1	3	67047.32	66845.52	67753.85	1.4	465.6	181	3400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	4	3	268605.41	264617.27	271094.11	2.4	1865.3	178	13400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	8	3	479330.68	478388.27	481737.57	0.7	3328.7	179	23900	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	16	3	829077.25	819262.56	834536.15	1.8	5757.5	183	42400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	32	3	1074531.64	1068994.50	1082234.29	1.2	7462.0	182	54700	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	fluree	Fluree v5.0.1	64	3	1077360.14	1074376.36	1093232.25	1.8	7481.7	177	53600	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	1	3	42480.15	40278.79	42694.34	5.7	295.0	169	2000	no	spread 5.7% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	4	3	160085.04	156566.57	171910.15	9.6	1111.7	193	9200	no	spread 9.6% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	8	3	346005.04	332916.91	348037.16	4.4	2402.8	170	16400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	16	3	617306.22	607338.06	619718.68	2.0	4286.8	171	29400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	32	3	659897.93	632844.25	662050.19	4.4	4582.6	171	31500	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	neo4j	Neo4j 5.26.33 Community	64	3	642792.53	614957.71	652570.48	5.9	4463.8	176	31900	no	spread 5.9% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	1	3	33984.46	33877.91	34235.36	1.1	236.0	189	1800	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	4	3	133796.16	124806.30	134703.01	7.4	929.1	184	6900	no	spread 7.4% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	8	3	264872.13	264334.18	267050.73	1.0	1839.4	175	13000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	16	3	515368.40	502381.12	519219.33	3.3	3578.9	173	25000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	32	3	542842.33	529263.68	553885.97	4.5	3769.7	168	25800	no	result counts differ between repeats
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	memgraph	Memgraph 3.11.0	64	3	537666.96	533730.97	547558.65	2.6	3733.8	172	26100	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	1	3	9472.45	9434.61	9493.87	0.6	65.8	152	400	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	4	3	37544.25	37370.46	38085.18	1.9	260.7	170	1800	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	8	3	74728.56	73388.90	75574.90	2.9	518.9	176	3700	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	16	3	143352.19	142499.33	143721.66	0.9	995.5	175	7000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	32	3	148433.96	146977.42	152072.26	3.4	1030.8	178	7500	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	falkordb	FalkorDB 6.0.4	64	3	148676.99	147019.46	149921.56	2.0	1032.5	180	7500	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	1	3	36748.71	36574.09	36808.67	0.6	255.2	186	1900	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	4	3	141892.73	140273.59	142374.33	1.5	985.4	177	7000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	8	3	284507.38	284253.63	285442.27	0.4	1975.7	168	13300	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	16	3	516795.36	516026.29	541893.38	5.0	3588.9	159	23900	no	spread 5.0% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	32	3	567102.38	565979.44	573573.46	1.3	3938.2	176	28000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mongodb	MongoDB 8.0.38	64	3	550710.47	549818.16	552586.42	0.5	3824.4	177	27200	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	1	3	34120.14	33465.88	34294.08	2.4	236.9	178	1700	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	4	3	124951.46	123024.92	126250.09	2.6	867.7	174	6100	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	8	3	233104.17	231479.53	235979.60	1.9	1618.8	175	11500	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	16	3	358754.22	357488.57	367209.08	2.7	2491.3	166	16900	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	32	3	358218.99	356061.06	358814.50	0.8	2487.6	182	18100	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	postgres	PostgreSQL 16.15	64	3	353191.77	351425.53	355869.06	1.3	2452.7	178	17600	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	1	3	27388.85	27173.99	27475.84	1.1	190.2	157	1200	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	4	3	99509.21	98308.47	99700.49	1.4	691.0	155	4300	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	8	3	184428.97	180624.79	187761.10	3.9	1280.8	150	7800	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	16	3	310552.35	300565.45	312418.54	3.8	2156.6	150	13000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	32	3	322022.75	316286.14	332874.97	5.2	2236.3	171	15800	no	spread 5.2% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	mysql	MySQL 8.0.46	64	3	319901.05	317593.13	322055.26	1.4	2221.5	171	15300	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	1	3	14719.22	14502.70	15380.22	6.0	102.2	164	700	no	spread 6.0% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	4	3	26116.42	25912.25	28376.30	9.4	181.4	140	1100	no	spread 9.4% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	8	3	40745.05	40077.16	41240.05	2.9	283.0	157	1800	no	result counts differ between repeats
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	16	3	56841.41	56236.34	58410.77	3.8	394.7	154	2500	no	result counts differ between repeats
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	32	3	63103.72	62919.12	64790.89	3.0	438.2	167	3000	no	result counts differ between repeats
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	virtuoso	Virtuoso 7.2.17	64	3	62032.77	60929.46	62756.19	2.9	430.8	172	3000	no	result counts differ between repeats
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	1	3	3493.97	3483.09	3519.89	1.1	24.3	205	200	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	4	3	10458.96	10162.72	11198.66	9.9	72.6	161	500	no	spread 9.9% > 5%
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	8	3	20912.40	20911.51	21152.18	1.2	145.2	170	1000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	16	3	40177.47	39383.37	40556.11	2.9	279.0	160	1800	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	32	3	40133.93	39898.38	40144.04	0.6	278.7	179	2000	yes	
+16v	m7a.4xlarge (16 vCPU, 64 GiB)	oxigraph	Oxigraph 0.5.13	64	3	41998.51	41708.43	43262.51	3.7	291.7	175	2100	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	1	3	63310.79	62766.20	63562.71	1.3	439.7	181	3200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	4	3	256325.66	255917.73	256752.14	0.3	1780.0	179	12800	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	8	3	486085.51	479787.88	491404.09	2.4	3375.6	178	24300	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	16	3	876315.52	874119.31	890170.75	1.8	6085.5	174	43000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	32	3	1610867.44	1610381.58	1624428.69	0.9	11186.6	182	82000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	64	3	2077039.67	2070074.65	2105935.21	1.7	14423.9	179	104700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	fluree	Fluree v5.0.1	128	3	2063645.63	2052771.66	2087248.58	1.7	14330.9	179	104000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	1	3	40315.23	29222.73	40574.67	28.2	280.0	115	1300	no	repeat 115 s < 120 s; spread 28.2% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	4	3	152937.78	132318.43	155215.53	15.0	1062.1	188	8100	no	spread 15.0% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	8	3	311847.59	300502.73	313804.98	4.3	2165.6	169	14700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	16	3	621109.56	618253.99	623067.75	0.8	4313.3	174	30200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	32	3	1128944.52	1124356.97	1153246.70	2.6	7839.9	146	46900	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	64	3	1311814.84	1287312.96	1334753.76	3.6	9109.8	163	60500	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	neo4j	Neo4j 5.26.33 Community	128	3	1282093.79	1257702.48	1300073.61	3.3	8903.4	171	61700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	1	3	31408.42	31296.06	31724.92	1.4	218.1	193	1700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	4	3	124643.41	123013.86	124946.45	1.6	865.6	182	6300	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	8	3	250010.57	244223.44	251270.84	2.8	1736.2	175	12200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	16	3	493237.23	491504.77	493962.23	0.5	3425.3	171	23400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	32	3	942662.45	935839.25	943179.83	0.8	6546.3	172	45100	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	64	3	1083195.79	1081983.76	1092043.46	0.9	7522.2	172	52200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	memgraph	Memgraph 3.11.0	128	3	1080561.96	1058324.42	1092908.82	3.2	7503.9	174	52800	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	1	3	9347.08	9332.05	9496.47	1.8	64.9	152	400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	4	3	37839.29	37412.33	38025.76	1.6	262.8	170	1800	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	8	3	74542.02	73748.77	76298.51	3.4	517.7	170	3600	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	16	3	151185.88	150285.80	151783.47	1.0	1049.9	176	7400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	32	3	292380.02	292294.28	294381.66	0.7	2030.4	176	14400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	64	3	300327.84	298902.01	300753.24	0.6	2085.6	178	14900	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	falkordb	FalkorDB 6.0.4	128	3	303786.87	301674.95	304047.45	0.8	2109.6	178	15000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	1	3	36394.89	34004.35	36812.59	7.7	252.7	147	1500	no	spread 7.7% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	4	3	132952.10	132401.02	133511.57	0.8	923.3	178	6600	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	8	3	272627.95	270242.02	273788.30	1.3	1893.2	167	12700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	16	3	539275.73	535573.45	541234.68	1.0	3745.0	166	25000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	32	3	886259.88	877336.73	904001.48	3.0	6154.6	170	42600	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	64	3	955878.19	953142.88	959777.18	0.7	6638.0	173	46000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mongodb	MongoDB 8.0.38	128	3	932738.08	926227.02	936545.43	1.1	6477.3	171	44600	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	1	3	34728.50	34711.17	35064.16	1.0	241.2	175	1700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	4	3	120754.70	117090.83	121048.07	3.3	838.6	178	6000	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	8	3	232854.75	232456.02	234678.29	1.0	1617.0	172	11200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	16	3	321832.36	318676.06	326036.20	2.3	2234.9	173	15700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	32	3	335723.72	331120.54	339094.88	2.4	2331.4	174	16400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	64	3	331707.47	331277.76	339257.28	2.4	2303.5	178	16800	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	postgres	PostgreSQL 16.15	128	3	333354.61	330744.79	336974.77	1.9	2315.0	175	16400	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	1	3	27782.53	27691.08	27815.42	0.4	192.9	155	1200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	4	3	93154.28	92648.42	93962.38	1.4	646.9	157	4100	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	8	3	168628.83	160402.69	169201.64	5.2	1171.0	155	7300	no	spread 5.2% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	16	3	266867.33	263387.27	269059.21	2.1	1853.2	158	11800	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	32	3	350129.79	332161.27	363701.71	9.0	2431.5	153	15500	no	spread 9.0% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	64	3	351756.06	339589.52	366415.66	7.6	2442.8	177	18000	no	spread 7.6% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	mysql	MySQL 8.0.46	128	3	352418.56	340830.15	356616.58	4.5	2447.4	169	16700	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	1	3	15181.28	14967.05	15408.60	2.9	105.4	140	600	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	4	3	27393.87	27065.66	29636.96	9.4	190.2	146	1200	no	spread 9.4% > 5%; result counts differ between repeats
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	8	3	38236.77	37833.88	39988.52	5.6	265.5	153	1700	no	spread 5.6% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	16	3	55552.69	55160.99	57515.81	4.2	385.8	156	2500	no	result counts differ between repeats
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	32	3	82151.27	74093.18	84443.51	12.6	570.5	192	4500	no	spread 12.6% > 5%; result counts differ between repeats
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	64	3	94274.08	94110.38	99759.28	6.0	654.7	166	4600	no	spread 6.0% > 5%; result counts differ between repeats
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	virtuoso	Virtuoso 7.2.17	128	3							5700	no	a repeat errored; no median
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	1	3	3495.06	3168.92	3501.49	9.5	24.3	206	200	no	spread 9.5% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	4	3	10112.37	9865.88	10157.89	2.9	70.2	177	500	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	8	3	19979.98	19084.72	20065.52	4.9	138.7	161	900	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	16	3	37011.40	34914.80	37407.14	6.7	257.0	173	1800	no	spread 6.7% > 5%
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	32	3	64744.66	64704.25	65632.42	1.4	449.6	176	3200	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	64	3	69793.71	69350.08	70307.48	1.4	484.7	179	3500	yes	
+32v	m7a.8xlarge (32 vCPU, 128 GiB)	oxigraph	Oxigraph 0.5.13	128	3	75613.14	75339.98	77876.72	3.4	525.1	176	3800	yes	
