@@ -4,7 +4,7 @@ Reproducible construction and results for the **BSBM Explore 100M** cross-model 
 
 Every SQL query executed in this benchmark (all 11 BSBM Explore queries) and every Flink streaming materialized view is compiled **100% verbatim** from Cypher by OrchidDB's formally verified Lean 4 compiler (`cypher-lean`, zero `sorry`) — zero hand-written SQL.
 
-![BSBM Explore 100M — PostgreSQL 18.7 + OrchidDB vs Fluree and 8 databases](charts/bsbm-100m-orchiddb-both-chart.png)
+![BSBM Explore 100M — PostgreSQL 18.7 + OrchidDB vs Fluree and 8 databases](charts/bsbm-100m-orchiddb-chart.png)
 
 ## Headline Results (`m7a.8xlarge`, 32 vCPU / 128 GiB, `us-east-1b`)
 
@@ -67,6 +67,6 @@ Every SQL query executed in this benchmark (all 11 BSBM Explore queries) and eve
      results/fluree_summary.tsv \
      results/results_m7a8xl_2host_direct.tsv \
      charts/bsbm-100m-orchiddb-both-chart.svg \
-     charts/bsbm-100m-orchiddb-both-chart.png \
+     charts/bsbm-100m-orchiddb-chart.png \
      results/results_m7a8xl_2host_flink_mv.tsv
    ```
