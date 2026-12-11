@@ -13,11 +13,44 @@
 --   max_wal_size = 16GB
 --   checkpoint_timeout = 30min
 
--- 4 covering indexes added on top of stock BSBM 100M indexes:
+-- Verified NOT NULL constraints (0 NULLs across all 16M BSBM 100M rows):
+ALTER TABLE product
+  ALTER COLUMN label SET NOT NULL,
+  ALTER COLUMN producer SET NOT NULL,
+  ALTER COLUMN propertynum1 SET NOT NULL,
+  ALTER COLUMN propertynum2 SET NOT NULL;
+ALTER TABLE offer
+  ALTER COLUMN product SET NOT NULL,
+  ALTER COLUMN vendor SET NOT NULL,
+  ALTER COLUMN price SET NOT NULL,
+  ALTER COLUMN validto SET NOT NULL,
+  ALTER COLUMN deliverydays SET NOT NULL;
+ALTER TABLE review
+  ALTER COLUMN product SET NOT NULL,
+  ALTER COLUMN person SET NOT NULL,
+  ALTER COLUMN language SET NOT NULL,
+  ALTER COLUMN reviewdate SET NOT NULL,
+  ALTER COLUMN title SET NOT NULL;
+ALTER TABLE vendor
+  ALTER COLUMN label SET NOT NULL,
+  ALTER COLUMN country SET NOT NULL,
+  ALTER COLUMN homepage SET NOT NULL;
+ALTER TABLE person
+  ALTER COLUMN name SET NOT NULL,
+  ALTER COLUMN country SET NOT NULL,
+  ALTER COLUMN mbox_sha1sum SET NOT NULL;
+
+-- 4 covering indexes + 4 high-selectivity partial indexes on top of stock BSBM 100M indexes:
 CREATE INDEX product_nr_cover ON product (nr) INCLUDE (propertynum1, propertynum2, propertynum3, label, propertytex1);
 CREATE INDEX product_prop12 ON product (propertynum1, propertynum2) INCLUDE (nr, label);
+CREATE INDEX product_label_prop12 ON product (label, nr) INCLUDE (propertynum1, propertynum2);
 CREATE INDEX offer_prod_valid ON offer (product, validto) INCLUDE (nr, vendor, price, deliverydays);
 CREATE INDEX review_prod_lang ON review (product, language, reviewdate DESC) INCLUDE (nr, person, title, rating1, rating2);
+CREATE INDEX vendor_de_cover ON vendor (nr) INCLUDE (label) WHERE country = 'DE';
+CREATE INDEX vendor_us_nr ON vendor (nr) WHERE country = 'US';
+CREATE INDEX offer_deliv_le3 ON offer (product, validto, price) INCLUDE (nr, vendor) WHERE deliverydays <= 3;
+CREATE INDEX review_en_prod_date ON review (product, reviewdate DESC) INCLUDE (nr, person, title, rating1, rating2, rating3, rating4) WHERE language = 'en';
+CREATE STATISTICS product_p12_stat (dependencies, ndistinct, mcv) ON propertynum1, propertynum2 FROM product;
 VACUUM ANALYZE;
 
 -- 4 Flink-materialized sink tables (schemas & queries compiled via `cypher-lean --unified cypher flink`):
